@@ -1,0 +1,19 @@
+{
+  "name": "effective-software-testing",
+  "displayName": "Effective Software Testing",
+  "version": "1.0.0",
+  "description": "Systematic, specification-driven software testing skill, rules, and anti-tautology guardrail hooks covering unit, contract, structural, mutation, TDD, and integration testing.",
+  "author": {
+    "name": "z0orb",
+    "url": "https://github.com/z0orb"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/z0orb/effective-software-testing"
+  },
+  "suggestedPrompts": [
+    "Design specification-based and boundary tests for this module",
+    "Audit my existing unit tests for tautologies, weak assertions, and overmocking",
+    "Write integration tests for this service and its external dependencies"
+  ]
+}
